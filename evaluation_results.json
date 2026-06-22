@@ -1,0 +1,105 @@
+{
+  "finetuned": {
+    "accuracy": 1.0,
+    "per_class": {
+      "analysis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 12.0
+      },
+      "hot_take": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "reaction": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 13.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        13
+      ]
+    ],
+    "label_names": [
+      "analysis",
+      "hot_take",
+      "reaction"
+    ],
+    "wrong_predictions": [],
+    "sample_classifications": [
+      {
+        "text": "I've been analyzing the pace of the game and it's clear that the teams that can control the tempo have a significant advantage. The Jazz have been doing a great job of that.",
+        "true_label": "analysis",
+        "predicted_label": "analysis",
+        "confidence": 0.4283185303211212
+      },
+      {
+        "text": "The NBA should get rid of the three-point line. It's making the game too focused on shooting and not enough on physical play.",
+        "true_label": "hot_take",
+        "predicted_label": "hot_take",
+        "confidence": 0.4270094335079193
+      },
+      {
+        "text": "The Thunder will make a deep playoff run this year. They have the talent and the chemistry.",
+        "true_label": "hot_take",
+        "predicted_label": "hot_take",
+        "confidence": 0.5375279784202576
+      },
+      {
+        "text": "Historically, teams that have a top-5 offense and a top-10 defense have a high chance of making it to the Finals. The Celtics are looking good in that regard.",
+        "true_label": "analysis",
+        "predicted_label": "analysis",
+        "confidence": 0.5727312564849854
+      },
+      {
+        "text": "The Bucks' fast break offense is one of the most efficient in the league, scoring 1.4 points per possession. Their speed and athleticism are unmatched.",
+        "true_label": "analysis",
+        "predicted_label": "analysis",
+        "confidence": 0.6617515683174133
+      }
+    ]
+  },
+  "baseline": {
+    "model": "llama-3.3-70b-versatile (zero-shot)",
+    "accuracy": 1.0,
+    "per_class": {
+      "analysis": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 12.0
+      },
+      "hot_take": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 10.0
+      },
+      "reaction": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 13.0
+      }
+    },
+    "unparseable": 0
+  }
+}

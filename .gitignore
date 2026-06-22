@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+fine_tuned_model/
+*.egg-info/
+dist/
+build/
